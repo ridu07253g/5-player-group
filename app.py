@@ -10,8 +10,8 @@ C_CYAN = "\033[96m"
 C_RESET = "\033[0m"
 
 # এখানে আপনার Render অ্যাপের আসল লিংক আর API Key বসান
-RENDER_URL = "https://আপনার-অ্যাপের-নাম.onrender.com"
-API_KEY = "change-me-secret-key"
+RENDER_URL = "https://five-player-group.onrender.com"
+API_KEY = "riduu_core"
 
 def fetch_uid_from_api():
     try:
